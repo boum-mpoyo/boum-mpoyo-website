@@ -91,3 +91,31 @@ nav a {
 nav a:hover {
     color: #ffffff;
 }
+#contact {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+#contact p {
+    margin: 0;
+}
+
+#contact a {
+    display: inline-block;
+    min-width: 220px;
+    padding: 12px 25px;
+    color: #d6b66f;
+    text-decoration: none;
+    border: 1px solid #d6b66f;
+    border-radius: 8px;
+    background-color: #101b32;
+    transition: 0.3s ease;
+}
+
+#contact a:hover {
+    background-color: #d6b66f;
+    color: #080d18;
+    transform: translateY(-3px);
+}
