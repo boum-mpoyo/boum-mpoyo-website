@@ -71,3 +71,23 @@ header img {
     margin-bottom: 25px;
     box-shadow: 0 0 25px rgba(214, 182, 111, 0.25);
 }
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 20px;
+    background-color: #080d18;
+    border-bottom: 1px solid #c6a45c;
+}
+
+nav a {
+    color: #d6b66f;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ffffff;
+}
