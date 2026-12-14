@@ -62,4 +62,12 @@ main p {
         font-size: 1.6rem;
     }
 }
-
+header img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #d6b66f;
+    margin-bottom: 25px;
+    box-shadow: 0 0 25px rgba(214, 182, 111, 0.25);
+}
