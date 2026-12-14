@@ -13,13 +13,13 @@ body {
 }
 
 header {
-    min-height: 75vh;
+    min-height: 85vh;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     text-align: center;
-    padding: 40px 20px;
+    padding: 60px 20px;
     background: linear-gradient(135deg, #101b32, #080d18);
     border-bottom: 2px solid #c6a45c;
 }
