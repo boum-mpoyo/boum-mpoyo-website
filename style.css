@@ -72,24 +72,31 @@ header img {
     box-shadow: 0 0 25px rgba(214, 182, 111, 0.25);
 }
 nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
     display: flex;
     justify-content: center;
+    align-items: center;
     flex-wrap: wrap;
-    gap: 25px;
-    padding: 20px;
+    gap: 15px;
+    padding: 18px 15px;
     background-color: #080d18;
     border-bottom: 1px solid #c6a45c;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
 }
-
 nav a {
     color: #d6b66f;
     text-decoration: none;
     font-size: 15px;
-    transition: 0.3s;
+    padding: 8px 12px;
+    border-radius: 6px;
+    transition: 0.3s ease;
 }
 
 nav a:hover {
-    color: #ffffff;
+    color: #080d18;
+    background-color: #d6b66f;
 }
 #contact {
     display: flex;
